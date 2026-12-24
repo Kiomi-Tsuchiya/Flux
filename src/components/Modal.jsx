@@ -126,6 +126,10 @@ export default function Modal() {
         let datosConfirmacion = null;
 
         window.cargarFormulario = (tipo, datos = null) => {
+            if (tipo === 'alerta_1' && !auth.currentUser) {
+                alert("Inicia sesión para publicar una alerta.");
+                return window.cargarFormulario('login');
+            }
             const modal = document.getElementById('modal-dinamico');
             const contenido = document.getElementById('contenido-formulario');
             if (tipo === 'confirmar_1' && datos) datosConfirmacion = datos;
