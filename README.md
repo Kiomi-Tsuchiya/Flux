@@ -6,8 +6,8 @@ Estado: MVP de portafolio, desarrollado en el segundo ciclo de la carrera. Todos
 
 Demo en vivo: (https://flux-psi-eight.vercel.app)
 
-![Página principal](docs/captura-inicio.png)
-![Formulario de alerta](docs/captura-alerta.png)
+![Página principal](docs/captura-inicio.PNG)
+![Formulario de alerta](docs/captura-alerta.PNG)
 
 ## Qué se puede hacer
 
